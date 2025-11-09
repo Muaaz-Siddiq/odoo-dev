@@ -1,0 +1,23 @@
+<odoo>
+    <record id="view_order_form_inherit_checklist" model="ir.ui.view">
+        <field name="name">sale.order.form.checklist</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <!-- Button -->
+            <xpath expr="//header" position="inside">
+                <button name="action_create_demo_checklist"
+                        type="object"
+                        string="Create Demo Checklist Order"
+                        class="oe_highlight"/>
+            </xpath>
+
+            <!-- Checklist tab -->
+            <xpath expr="//sheet/notebook/page[3]" position="before">
+                <page string="Checklist" name="checklist_page">
+                    <field name="checklist_ids" widget="many2many_checkboxes"/>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

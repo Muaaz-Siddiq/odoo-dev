@@ -1,0 +1,16 @@
+<odoo>
+    <record id="checklist_verify_customer" model="sale.checklist">
+        <field name="name">Verify Customer</field>
+        <field name="code">verify_customer</field>
+    </record>
+
+    <record id="checklist_verify_pricelist" model="sale.checklist">
+        <field name="name">Verify Pricelist</field>
+        <field name="code">verify_pricelist</field>
+    </record>
+
+    <record id="checklist_contact_customer" model="sale.checklist">
+        <field name="name">Contact Customer</field>
+        <field name="code">contact_customer</field>
+    </record>
+</odoo>
